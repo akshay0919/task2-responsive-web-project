@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 Project</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>My Web Project</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Form</a></li>
+            <li><a href="#">Tasks</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Contact Form -->
+        <div class="form-section">
+
+            <h1>Contact Form</h1>
+
+            <form id="contactForm">
+
+                <input type="text" id="name" placeholder="Enter Your Name">
+
+                <input type="email" id="email" placeholder="Enter Your Email">
+
+                <textarea id="message" placeholder="Enter Message"></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+            <p id="error"></p>
+
+        </div>
+
+        <!-- Todo List -->
+        <div class="todo-section">
+
+            <h1>To-Do List</h1>
+
+            <div class="todo-input">
+
+                <input type="text" id="taskInput" placeholder="Enter a task">
+
+                <button onclick="addTask()">Add</button>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
